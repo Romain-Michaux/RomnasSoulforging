@@ -1,0 +1,16 @@
+dev\hytalemodding\soulforging\SoulforgeConfig.class
+dev\hytalemodding\soulforging\SoulforgeEngine.class
+dev\hytalemodding\soulforging\SoulstatsCommand.class
+dev\hytalemodding\soulforging\SoulTrait$GearSlot.class
+dev\hytalemodding\RomnasSoulforging.class
+dev\hytalemodding\soulforging\SoulforgeTooltipProvider.class
+dev\hytalemodding\soulforging\SoulforgeCombat.class
+dev\hytalemodding\soulforging\TitleForge.class
+dev\hytalemodding\soulforging\SoulforgeRecipeManager.class
+dev\hytalemodding\soulforging\TraitScale.class
+dev\hytalemodding\soulforging\SouldebugCommand.class
+dev\hytalemodding\soulforging\SoulTraitRoll.class
+dev\hytalemodding\soulforging\SoulforgeEvents.class
+dev\hytalemodding\soulforging\SoulforgeConfig$TraitRange.class
+dev\hytalemodding\soulforging\SoulTrait.class
+dev\hytalemodding\soulforging\ItemTier.class

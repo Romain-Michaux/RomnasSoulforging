@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "infusionChance": 1.0,
+  "tiers": {
+    "Uncommon": { "traitSlots": 1, "valueCap": 0.35, "color": "#62c073" },
+    "Rare":     { "traitSlots": 2, "valueCap": 0.55, "color": "#4a9eff" },
+    "Epic":     { "traitSlots": 3, "valueCap": 0.80, "color": "#c084fc" },
+    "Legendary":{ "traitSlots": 4, "valueCap": 1.00, "color": "#ff9f43" }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Group": "dev.hytalemodding",
+  "Name": "RomnasSoulforging",
+  "Version": "1.0.0",
+  "Main": "dev.hytalemodding.RomnasSoulforging",
+  "ServerVersion": "2026.02.19-1a311a592",
+  "IncludesAssetPack": false,
+  "Dependencies": {
+    "org.herolias:DynamicTooltipsLib": "1.5.0"
+  }
+}
